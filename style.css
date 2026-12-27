@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 20px; color: #1f2933; background: #f7f9fc; }
+h1 { color: #14508c; }
+h2 { margin-top: 32px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #c5d0dc; padding: 8px; text-align: center; }
+th { background: #14508c; color: #fff; }
+.pass { color: #137333; font-weight: bold; }
+.fail { color: #c5221f; font-weight: bold; }
+input, button { padding: 8px; font-size: 16px; }
+button { background: #14508c; color: #fff; border: 0; cursor: pointer; }
+.card { max-width: 360px; margin-top: 16px; padding: 16px; background: #fff; border: 2px solid #14508c; }
